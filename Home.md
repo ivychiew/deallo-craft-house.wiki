@@ -1,6 +1,6 @@
 Welcome to the deallo-craft-house wiki!
 
-The following are Sprint Backlog Items:
+## **The following are Sprint Backlog Items:**
 
 Sprint 1
 1. Create an account/Sign-in
@@ -24,4 +24,4 @@ Sprint 3
 1. Delivery Detail Summary
 1. Feedback/transactions
 
-The following is a link to our Trello Task Boards: https://trello.com/b/FVb5YeDD/sprint-1
+## The following is a link to our Trello Task Boards: https://trello.com/b/FVb5YeDD/sprint-1
