@@ -3,13 +3,13 @@ Welcome to the deallo-craft-house wiki!
 The following are Sprint Backlog Items:
 
 Sprint 1
-1.	Create an account/Sign-in
-2.	Add a sales record
-3.	Edit a sales record
-4.	Delete a sales record
-5.	Customer Support
-6.	Product categories/Browse
-7.	Security/Privacy Setting
+1. Create an account/Sign-in
+1. Add a sales record
+1. Edit a sales record
+1. 1Delete a sales record
+1. Customer Support
+1. Product categories/Browse
+1. Security/Privacy Setting
 
 Sprint 2
 8. Add to basket
